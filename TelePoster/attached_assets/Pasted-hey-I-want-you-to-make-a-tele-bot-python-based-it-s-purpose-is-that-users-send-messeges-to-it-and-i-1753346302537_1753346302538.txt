@@ -1,0 +1,35 @@
+hey I want you to  make a tele bot python based
+it's purpose is that users send messeges to it and it forwards these messeges to a specific group showing the username or displayname and the ID of the user
+also when a user sends a messege to the bot the bot have to reply with (((((((✅ تم إرسال رسالتك، سيتم الرد عليك في أقرب وقت ممكن .))))))) so that it gets confirmed that they sent the messege, also in that specific group where messeges from users gets forwarded by the bot the members of that group see the user or display and the ID then if a member replies to a messege of a user that was forwarded by the bot, the bot takes that reply and forward it back to the same user that was replied to without showing who replied and ofcourse a messege will appear in the group confirming that the messege was sent to the user and the bot will say (((((((تم إرسال الرد للمستخدم ✅)))))))))
+. also I want a start button that appears on the chat with the bot and that button will always be there and when clicked the user activates the /start command and the bot must reply with (((((((((مرحبا بك . في بوت تواصل الأقسام
+
+البوت مخصص لـ :
+-• تفعيل الموقع من خلال إرسال دليل الإشتراك
+-• إرسال ما ورد لكم في الاختبار
+-• إرسال الملاحظات والاقتراحات
+
+ارسل رسالتك و سيتم الرد عليك في أقرب وقت 🫡))))))))))
+.this will be the only command that the users are allowed to use. 
+now the commands that that specific group can use and these commands will only be allowed to be used inside the group and no outsider can use them
+and the commands will be
+/all - a command that is typed to send a global messege to all bot users and it's format is /all <messege>
+and that messege will be sent to everyone who uses the bot
+2nd - /list - a command used to show the number of the users of the bot
+its format /list
+3rd - /ban - if a user sends an Inappropriate messege the members will use this command and simply they just type /ban <id>
+and the format could be /ban <id> or /ban <id> <reason> and when used the user won't be able to send messeges to the bot and the bot will reply with (((((لقد تم حظرك من استخدام البوت❌))))))) everytime the send a messege to the bot and there messeges won't be sent to the group
+4th /unban - same as ban but just remove the user from a ban and when used the bot will send a messege to the banned user saying ((((((! لقد تم رفع الحظر نرجو عدم تكرار الأخطاء السابقة))))))
+5th /banlist - this command will show a list with the ids of the banned users and the reason they got banned if there were no reason then it will just type the ID
+6th /history - when used it shows all the messeges that was sent by a user with the date of each and is preformed by sending /history to a messege that was sent by a user or /history <id>
+7th /delete - this command is to delete messeges that was sent to a user by mistake so if I reply to an older reply with /delete it gets deleted
+8th /delete all - this cmd is used to delete the last messege that was sent by /all command and if multiple /all were used sending /delete all will delete them one by one as much as /delete all is used
+9th - /commands - this command shows a list of all the previous commands and how to use them
+-----
+we will use json files to keep the data saved and there names will be
+1st - users.json for /list this file will contain all the username and ID of all of the bot users and their count so whenever /list is used it just sends the number of users
+2nd - user_history.json this will contain all the messeges of every user and the date and the ID and user name of all users
+3rd broadcast.json this file will contain the ID of users who received the /all so the /delete can delete /all messeges from them
+4th banlist. json - this will contain the ID and username and the reason of every banned user so we can unban them later
+5th main.py - of course this will contain the code that you will generate that will make this bot work
+NOTE:IF THESE FILES ARE ALREADY CREATED MAKE THE BOT GRAB THE INFO FROM THEM AND NOT CREATE A NEW FILE
+so now create the code for this bot and tell me if you need anything
